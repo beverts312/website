@@ -12,5 +12,5 @@ metadata:
 spec:
   type: website
   lifecycle: production
-  owner: starlord
+  owner: user:bailey
   system: main-aws
